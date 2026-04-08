@@ -1,0 +1,8 @@
+{
+  "name": "Sectionly Morocco",
+  "description": "A premium sales page builder for Moroccan entrepreneurs, optimized for WhatsApp conversions with an editorial artisan aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
